@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Absensi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📋 Website Absensi</h1>
+
+    <div class="form-group">
+        <label>Nama</label>
+        <input type="text" id="nama" placeholder="Masukkan nama">
+    </div>
+
+    <div class="form-group">
+        <label>Keterangan</label>
+        <select id="keterangan">
+            <option value="">-- Pilih Keterangan --</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Izin">Izin</option>
+            <option value="Sakit">Sakit</option>
+            <option value="Alfa">Alfa</option>
+        </select>
+    </div>
+
+    <button class="btn-add" onclick="tambahAbsensi()">Tambah Absensi</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Keterangan</th>
+                <th>Waktu</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="dataAbsensi"></tbody>
+    </table>
+
+    
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
